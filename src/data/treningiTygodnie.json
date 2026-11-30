@@ -7702,9 +7702,96 @@
          ]
       },
       {
-         "dzien": "Niedziela (Odpoczynek)",
-         "cel": "Dzień wolny od treningu. Decyzję o kolejnych biegach podejmuję po raporcie z testu.",
+         "dzien": "Niedziela (Bieg na Bieżni)",
+         "cel": "Bieg na bieżni. Nachylenie 2%.",
+         "bieg": "45 min łącznie (w tym 30 min części głównej przy 11.0 km/h i nachyleniu 2.0%)",
+         "chlodzenie": "Marsz przed i po biegu łącznie ok 1 km",
+         "cwiczenia": [
+            "Rozciąganie zginacza biodra w wykroku – 2x30s na stronę",
+            "Rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę",
+            "Rozciąganie łydki przy ścianie (kolano ugięte) 2x30s na stronę"
+         ]
+      }
+   ],
+   [
+      {
+         "dzien": "Poniedziałek (Odpoczynek)",
+         "cel": "Pełna regeneracja po niedzielnej bieżni. Bez treningu, wystarczy swobodny spacer.",
+         "aktywnosc": "Spacer 4km",
          "cwiczenia": []
+      },
+      {
+         "dzien": "Wtorek (Bieg 1 - Las)",
+         "cel": "Pierwszy bieg tygodnia po łagodnym leśnym terenie. Tętno 145-155 bpm, krótszy krok i wyższa kadencja. Kolano ma zostać na 0-2/10.",
+         "rozgrzewka": "1 km bardzo lekko",
+         "bieg": "7-8 km po łagodnym terenie w tempie 5:40-5:55/km, bez stromych zbiegów",
+         "chlodzenie": "5 min marszu + rozciąganie biodra w wykroku 2x30s na stronę + rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę",
+            "Stanie na jednej nodze na poduszce sensomotorycznej 2x30s na stronę"
+         ]
+      },
+      {
+         "dzien": "Środa (Dzień Uzupełniający 1 - Siła z Hantlami i Stepem)",
+         "cel": "Siła biegowa na stepie i z hantlami, RPE 6. Przy dyskomforcie w kolanie, pachwinie lub dwugłowym pomijam dane ćwiczenie.",
+         "rozgrzewka": "5 min marszu + krążenia stawu skokowego 2x10 w każdą stronę na nogę",
+         "cwiczenia": [
+            "Step-up z hantlami na niski step 3x8 na stronę (kolano nad 2. palcem)",
+            "Wykrok wsteczny z hantlą przy klatce 2x8 na stronę",
+            "Mostek jednonóż z piętą na stepie 3x8 na stronę (pauza 2s w górze)",
+            "Przysiad z hantlą do stepu 3x8 (3s w dół)",
+            "Wspięcia na palce z hantlą na stepie 3x12 (1s góra, 3s dół)",
+            "Spacer farmera z hantlą w jednej ręce 2x60s na stronę"
+         ]
+      },
+      {
+         "dzien": "Czwartek (Bieg 2 - Bieżnia)",
+         "cel": "Drugi bieg tygodnia na bieżni, nachylenie 1-2%. Tętno 145-155 bpm, prędkość 10,2-10,7 km/h.",
+         "rozgrzewka": "1 km bardzo lekko na bieżni",
+         "bieg": "8-9 km na bieżni w tempie 5:35-5:55/km, nachylenie 1-2%",
+         "chlodzenie": "5 min marszu + rozciąganie biodra w wykroku 2x30s na stronę + rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę",
+         "cwiczenia": [
+            "Odwodzenie biodra w staniu z gumą na kostkach 2x10 na stronę",
+            "Stanie na jednej nodze oczy zamknięte 2x30s na stronę"
+         ]
+      },
+      {
+         "dzien": "Piątek (Dzień Uzupełniający 2 - Równowaga, Stopa i Kontrola Zejść)",
+         "cel": "Równowaga jednonóż z hantlą, wolne zejścia ze stepu i praca na stopie, RPE 5-6. Niski step, kontrola osi kolana.",
+         "rozgrzewka": "3 min marszu + krążenia stawu skokowego 2x10 w każdą stronę na nogę",
+         "cwiczenia": [
+            "Stanie na jednej nodze na poduszce sensomotorycznej z przenoszeniem hantla 3x30s na stronę",
+            "Zejścia ze stepu przodem 3x6 na stronę (3s w dół)",
+            "Półprzysiad jednonóż do stepu z gumą nad kolanami 2x6 na stronę (3s w dół)",
+            "Wspięcia na palce jednonóż na stepie 2x8 na stronę (1s góra, 3s dół)",
+            "Tibialis raise przy ścianie 2x15",
+            "Deska z unoszeniem naprzemiennym nogi 2x6 na stronę"
+         ]
+      },
+      {
+         "dzien": "Sobota (Bieg 3 - Las)",
+         "cel": "Najdłuższy bieg tygodnia po łagodnym leśnym terenie. Tętno 145-155 bpm, zbiegi spokojnie krótkim krokiem, bez stromych. Przy 3/10 z kolana kończę marszem.",
+         "rozgrzewka": "1 km bardzo lekko",
+         "bieg": "9-11 km po łagodnym terenie w tempie 5:30-5:55/km",
+         "chlodzenie": "5 min marszu + rozciąganie biodra w wykroku 2x30s na stronę + rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę",
+            "Stanie na jednej nodze oczy zamknięte 2x30s na stronę"
+         ]
+      },
+      {
+         "dzien": "Niedziela (Dzień Uzupełniający 3 - Mobilność i Regeneracja)",
+         "cel": "Osobna jednostka po biegu. Rolowanie tylko pośladek, czworogłowy i łydka, bez pasma IT. Nacisk lekki, omijam bolesne punkty.",
+         "rozgrzewka": "3 min marszu",
+         "cwiczenia": [
+            "Mobilność stawu skokowego w wykroku przy ścianie 2x10 na stronę",
+            "Rotacje tułowia w pozycji czworaczej 2x8 na stronę",
+            "Fire hydrant w pozycji czworaczej 2x10 na stronę",
+            "Rolowanie rolerem pośladka wielkiego 60s na stronę",
+            "Rolowanie piłką pośladka średniego 60s na stronę",
+            "Rolowanie rolerem czworogłowego 60s na stronę",
+            "Rolowanie rolerem łydki 60s na stronę"
+         ]
       }
    ]
 ]
