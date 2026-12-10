@@ -7793,5 +7793,75 @@
             "Rolowanie rolerem łydki 60s na stronę"
          ]
       }
+   ],
+   [
+      {
+         "dzien": "Poniedziałek (Odpoczynek)",
+         "cel": "Pełna regeneracja po tygodniu z bieżnią i pracą na nogach. Bez treningu.",
+         "cwiczenia": []
+      },
+      {
+         "dzien": "Wtorek (Bieg 1 - Las lub Bieżnia)",
+         "cel": "Spokojny bieg po wolnym poniedziałku. Tętno 145-155 bpm, krótszy krok i wyższa kadencja. Kolano ma zostać na 0-2/10, lewa łydka bez sygnału. Przy oblodzonym lesie bieżnia.",
+         "rozgrzewka": "1 km bardzo lekko",
+         "bieg": "Wariant Las: 7-8 km w tempie 5:40-5:55/km. Wariant Bieżnia: 7-8 km przy 10,4-10,6 km/h, nachylenie 1-1,5%",
+         "chlodzenie": "5 min marszu + rozciąganie biodra w wykroku 2x30s na stronę + rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę (lewą delikatnie, bez bólu)",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej)"
+         ]
+      },
+      {
+         "dzien": "Środa (Dzień Uzupełniający 1 - Siła z Hantlami i Stepem)",
+         "cel": "Kontrola osi kolana, siła nóg, tył uda i góra ciała, RPE 6. Wszystkie ćwiczenia stojące na twardej podłodze, zaczynam od prawej nogi. Lewa łydka: wspięcia tylko bez ciężaru.",
+         "rozgrzewka": "5 min marszu + krążenia stawu skokowego 2x10 w każdą stronę na nogę",
+         "cwiczenia": [
+            "Zejścia ze stepu przodem 3x6 na stronę (3s w dół, niski step)",
+            "Step-up boczny z hantlą 3x6 na stronę (hantla 5-6 kg, kolano nad 2. palcem)",
+            "Mostek biodrowy obunóż z hantlą na biodrach, izometria 3x30s (na podłodze)",
+            "Wspięcia na palce obunóż na podłodze bez ciężaru 3x12 (1s góra, 3s dół)",
+            "Wiosłowanie z hantlą w oparciu o step 3x8 na stronę",
+            "Bird dog z pauzą 2x6 na stronę (pauza 3s)",
+            "Deska klasyczna 2x30s"
+         ]
+      },
+      {
+         "dzien": "Czwartek (Bieg 2 - Najdłuższy, Las lub Bieżnia)",
+         "cel": "Najdłuższy bieg tygodnia przed weekendem. Tętno 145-155 bpm. Jeśli lewa łydka da powyżej 2/10 lub kolano powyżej 2/10, skracam do 8-9 km.",
+         "rozgrzewka": "1 km bardzo lekko",
+         "bieg": "Wariant Las: 10-11 km w tempie 5:35-5:55/km, bez stromych zbiegów. Wariant Bieżnia: 10-11 km przy 10,4-10,7 km/h, nachylenie 1-1,5%",
+         "chlodzenie": "5 min marszu + rozciąganie biodra w wykroku 2x30s na stronę + rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę (lewą delikatnie, bez bólu)",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej)"
+         ]
+      },
+      {
+         "dzien": "Piątek (Dzień Uzupełniający 3 - Mobilność i Regeneracja)",
+         "cel": "Lekka jednostka przed sobotnim biegiem i wyjazdem. Rolowanie tylko pośladek, czworogłowy i łydka. Na lewej łydce omijam twardy punkt, bez bezpośredniego nacisku.",
+         "rozgrzewka": "3 min marszu",
+         "cwiczenia": [
+            "Mobilność stawu skokowego w wykroku przy ścianie 2x10 na stronę (zaczynam od prawej)",
+            "Kołyska bioder w pozycji czworaczej 2x10",
+            "Otwarta książka w leżeniu bokiem 2x8 na stronę",
+            "Rolowanie rolerem pośladka wielkiego 60s na stronę",
+            "Rolowanie piłką pośladka średniego 60s na stronę",
+            "Rolowanie rolerem czworogłowego 60s na stronę",
+            "Rolowanie rolerem łydki 60s na stronę (lewa: delikatnie, omijam punkt tkliwy)"
+         ]
+      },
+      {
+         "dzien": "Sobota (Bieg 3 - Krótki, Rano + Wyjazd)",
+         "cel": "Krótki lekki bieg rano, żeby nogi były świeże na wieczorny wyjazd. Bez przyspieszania.",
+         "rozgrzewka": "1 km bardzo lekko",
+         "bieg": "Wariant Las: 7-8 km w tempie 5:45-5:55/km. Wariant Bieżnia: 7-8 km przy 10,4-10,5 km/h, nachylenie 1-1,5%",
+         "chlodzenie": "5 min marszu + rozciąganie biodra w wykroku 2x30s na stronę + rozciąganie łydki przy ścianie (kolano proste) 2x30s na stronę",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej)"
+         ]
+      },
+      {
+         "dzien": "Niedziela (Odpoczynek)",
+         "cel": "100% odpoczynek po wyjeździe, bez treningu.",
+         "cwiczenia": []
+      }
    ]
 ]
