@@ -7863,5 +7863,96 @@
          "cel": "100% odpoczynek po wyjeździe, bez treningu.",
          "cwiczenia": []
       }
+   ],
+   [
+      {
+         "dzien": "Poniedziałek (Mobilność i Core)",
+         "cel": "Krótka sesja mobilności i core przed startem tygodnia. Nogi 0/10, pełna kontrola i twarda podłoga.",
+         "rozgrzewka": "brak (krótka sesja 15 min w domu)",
+         "aktywnosc": "Mobilność stawu skokowego, bioder i odcinka piersiowego + core (ok. 15 min)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Knee-to-wall 2x6-8 na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Kołyska bioder 2x8-10 (twarda podłoga)",
+            "Otwarta książka 2x5-6 na stronę (twarda podłoga, zaczynam od prawej strony)",
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Dead bug 2x8 na stronę (twarda podłoga)"
+         ]
+      },
+      {
+         "dzien": "Wtorek (Bieg 1 - Tlenowy, Las lub Bieżnia)",
+         "cel": "Spokojny bieg tlenowy 8-9 km. Tętno 145-155 bpm (AeT 160-164 bpm), nogi 0/10.",
+         "rozgrzewka": "Bieżnia: 5-6 min marszu (5,5-6,2 km/h) + 1 km lekkiego truchtu",
+         "bieg": "Wariant Las: 8-9 km w tempie 5:35-5:55/km. Wariant Bieżnia: 8-9 km przy 10,5-10,8 km/h, nachylenie 1-1,5%",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Środa (Dzień Uzupełniający 1 - Oś Kolana, Siła i Core)",
+         "cel": "Kontrola osi kolana, równowaga jednonóż, siła nóg i góry ciała oraz core i rolowanie. Twarda podłoga, zaczynam od prawej/słabszej strony, oszczędzam lewą łydkę.",
+         "rozgrzewka": "5 min lekkiego ruchu i mobilności stawów",
+         "aktywnosc": "Trening uzupełniający (max 6-7 pozycji, twarda podłoga)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Wykrok w tył z kontrolą osi kolana 3x6 na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Równowaga jednonóż 3x30s na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Rumuński martwy ciąg jednonóż z hantlem/sztangą do 9,5-10 kg 3x8 na stronę (zaczynam od prawej nogi)",
+            "Wiosłowanie w opadzie tułowia z hantlem 7-8 kg 3x8 na stronę (zaczynam od prawej ręki)",
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Bird dog z kontrolą miednicy 2x6-8 na stronę (zaczynam od prawej strony)",
+            "Rolowanie czworogłowego obunóż na rollerze 60s (bez pasma IT)"
+         ]
+      },
+      {
+         "dzien": "Czwartek (Bieg 2 - Long Run, Las lub Bieżnia)",
+         "cel": "Przeniesiony Long 12-14 km przed weekendem. Tętno 145-155 bpm, nogi 0/10.",
+         "rozgrzewka": "Bieżnia: 5-6 min marszu (5,5-6,2 km/h) + 1 km lekkiego truchtu",
+         "bieg": "Wariant Las: 12-14 km w tempie 5:35-5:55/km. Wariant Bieżnia: 12-14 km przy 10,5-10,8 km/h, nachylenie 1-1,5%",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Piątek (Dzień Uzupełniający 2 - Stabilizacja, Siła i Core)",
+         "cel": "Stabilizacja, siła i core przed sobotnim biegiem w terenie. Twarda podłoga, zaczynam od prawej/słabszej strony, bez rolowania pasma IT.",
+         "rozgrzewka": "5 min lekkiego ruchu przygotowawczego",
+         "aktywnosc": "Trening uzupełniający (twarda podłoga)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Wejście na step z kontrolą kolana 3x6 na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Równowaga jednonóż z podaniem hantla/piłki 2x6 na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Zakrok/przysiad bułgarski z lekkim obciążeniem 3x6-8 na stronę (zaczynam od prawej nogi)",
+            "Wyciskanie hantla w klęku jednonóż lub leżąc do 9,5-10 kg 3x8 na stronę (zaczynam od prawej ręki)",
+            "Dead bug lub side plank 2x8 na stronę / 2x25s na stronę (twarda podłoga, zaczynam od prawej strony)",
+            "Rolowanie czworogłowego obunóż na rollerze 60s (bez pasma IT)"
+         ]
+      },
+      {
+         "dzien": "Sobota (Bieg 3 - Teren / Trail, do 10 km)",
+         "cel": "Krótszy bieg terenowy do 10 km. Tętno 145-155 bpm, podejścia pod kontrolą, bez wejścia na AeT 160-164 bpm.",
+         "rozgrzewka": "10 min dynamicznego marszu w terenie + lekki trucht",
+         "bieg": "Teren / Trail: do 10 km w strefie tlenowej 145-155 bpm, na stromszych podejściach przejście do marszu, żeby trzymać tlen i nie przekraczać AeT",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Niedziela (Dzień Uzupełniający 3 - Mobilność i Wyciszenie)",
+         "cel": "Spokojna jednostka uzupełniająca na domknięcie tygodnia po biegu w terenie. Twarda podłoga, zaczynam od prawej/słabszej strony, oszczędzam lewą łydkę.",
+         "rozgrzewka": "5 min lekkiego ruchu i mobilności",
+         "aktywnosc": "Krótki trening uzupełniający (twarda podłoga)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Równowaga jednonóż 2x30s na stronę (twarda podłoga, zaczynam od prawej nogi)",
+            "Mostek biodrowy obunóż lub jednonóż bez obciążenia lewej łydki 3x8-10 (zaczynam od prawej nogi)",
+            "Wiosłowanie w opadzie tułowia z hantlem 7-8 kg 2x8 na stronę (zaczynam od prawej ręki)",
+            "Bird dog z kontrolą odcinka lędźwiowego 2x6 na stronę (zaczynam od prawej strony)",
+            "Rolowanie czworogłowego obunóż na rollerze 60s (bez pasma IT)"
+         ]
+      }
    ]
 ]
