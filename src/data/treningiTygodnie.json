@@ -7954,5 +7954,83 @@
             "Rolowanie czworogłowego obunóż na rollerze 60s (bez pasma IT)"
          ]
       }
+   ],
+   [
+      {
+         "dzien": "Poniedziałek (Izometria i Oś Kolana)",
+         "cel": "Trening uzupełniający w domu (ok. 30 min, 6 ćwiczeń). Pauzy 3-4 s w najtrudniejszym punkcie, twarda podłoga, start od prawej nogi, 0/10 bólu.",
+         "rozgrzewka": "5 min lekkiego ruchu i mobilności stawów (bez obciążania lewej łydki)",
+         "aktywnosc": "Izometria, kontrola osi kolana i core (Tydzień A)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Wall sit izometryczny 3x35-45s (kolana nad 2. palcem, bez kłucia w rzepce)",
+            "Split squat izometryczny w miejscu 3x25-30s na stronę (twarda podłoga, start od prawej nogi)",
+            "Glute bridge z gumą mini-band i pauzą 3-4s u góry 3x10 (start od prawej strony)",
+            "Odwodzenie nogi w bok izometryczne przy ścianie/z gumą 3x25-30s na stronę (start od prawej nogi)",
+            "Floor press jednorącz z hantlem 3x10-12 na stronę (start od prawej ręki)",
+            "Hollow body hold lub martwy robak z pauzą 3s 3x25-30s (odcinek lędźwiowy dociśnięty do podłogi)"
+         ]
+      },
+      {
+         "dzien": "Wtorek (Bieg Tlenowy)",
+         "cel": "Spokojny bieg tlenowy 8-10 km. Tętno 145-155 bpm (AeT 160-164 bpm), nogi 0/10, bez szarpania na zbiegach.",
+         "rozgrzewka": "Bieżnia: 5-6 min marszu + 1 km lekkiego truchtu (lub w terenie spokojny start)",
+         "bieg": "8-10 km w strefie 145-155 bpm (las lub bieżnia, nachylenie 1-1,5%)",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Środa (Core, Stabilizacja i Góra Ciała)",
+         "cel": "Krótki trening uzupełniający w domu przed świętami (ok. 25-30 min, 6 ćwiczeń). Start od prawej strony, 0/10, bez rolowania IT i tyłu prawego uda.",
+         "rozgrzewka": "5 min lekkiego ruchu i oddechu",
+         "aktywnosc": "Stabilizacja jednonóż, antyrotacja i góra ciała (Tydzień A)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Stanie na jednej nodze z lekkim wychyleniem tułowia (izometria) 3x30s na stronę (twarda podłoga, oczy otwarte, start od prawej nogi)",
+            "Wiosłowanie w opadzie tułowia z hantlem/gumą (pauza 2-3s) 3x10-12 na stronę (start od prawej ręki)",
+            "Pallof press z pauzą 3s 3x8-10 na stronę (start od prawej strony)",
+            "Copenhagen plank (skrócony na kolanie) lub plank bokiem z pauzą 2x20-25s na stronę (start od prawej strony)",
+            "Wyciskanie hantli nad głowę stojąc 3x10 na stronę (start od prawej ręki)",
+            "Martwy robak z pauzą 3s w wyproście kończyn 2x6-8 na stronę"
+         ]
+      },
+      {
+         "dzien": "Czwartek (Wigilia, Lekki Spacer)",
+         "cel": "Rozruch na świeżym powietrzu przed kolacją. Nogi 0/10, zero zmęczenia mięśniowego.",
+         "rozgrzewka": "brak",
+         "aktywnosc": "Lekki spacer 30-60 min",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": []
+      },
+      {
+         "dzien": "Piątek (Luźny Tlen lub Spacer)",
+         "cel": "Jeśli jest okienko rano: 6-8 km w 145-155 bpm. Jeśli cały dzień w gościach: sam spacer bez odrabiania na siłę.",
+         "rozgrzewka": "5 min marszu / lekkiego truchtu (jeśli bieg)",
+         "bieg": "Wariant bieg: 6-8 km w strefie 145-155 bpm. Wariant spacer: brak biegu",
+         "chlodzenie": "3-5 min spokojnego marszu (jeśli bieg)",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi - tylko po biegu)"
+         ]
+      },
+      {
+         "dzien": "Sobota (Long Run)",
+         "cel": "Główny bieg tygodnia 14-16 km. Tętno 145-155 bpm, nogi 0/10.",
+         "rozgrzewka": "Bieżnia: 5-6 min marszu + 1 km lekkiego truchtu (lub w lesie spokojny start)",
+         "bieg": "14-16 km w strefie 145-155 bpm (las lub bieżnia)",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Niedziela (Regeneracja)",
+         "cel": "Pełna regeneracja po świętach i Longu; ewentualnie krótki spacer.",
+         "rozgrzewka": "brak",
+         "aktywnosc": "OFF / ewentualny krótki spacer",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": []
+      }
    ]
 ]
