@@ -8032,5 +8032,87 @@
          "chlodzenie": "spokojny oddech",
          "cwiczenia": []
       }
+   ],
+   [
+      {
+         "dzien": "Poniedziałek (Boczna i Balans)",
+         "cel": "Boczna stabilizacja miednicy i balans po niedzielnym Longu. Start od prawej strony, 0/10, bez rolowania IT i tyłu prawego uda.",
+         "rozgrzewka": "5 min spokojnego ruchu (krążenia bioder, oddech, bez obciążania lewej łydki)",
+         "aktywnosc": "Trening uzupełniający w domu (Tydzień B - Boczna/Balans, max 6-7 ćwiczeń)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Clamshell z mini-band (lub unoszenie uda w leżeniu bokiem z kontrolą miednicy) 3x12 na stronę (start od prawej strony)",
+            "Step-down na niskim stopniu z kontrolą kolana 3x6-8 na stronę (twarda podłoga, start od prawej nogi)",
+            "Mostek biodrowy jednonóż z pauzą 2s (bez szarpania dwugłowego) 3x8 na stronę (start od prawej nogi)",
+            "Side plank z uniesieniem górnej nogi lub na kolanie 2x20-25s na stronę (start od prawej strony)",
+            "Floor press jednorącz 6 kg 3x10 na stronę (start od prawej ręki)",
+            "Bird dog z kontrolą miednicy 3x8-10 na stronę (start od prawej strony)"
+         ]
+      },
+      {
+         "dzien": "Wtorek (Bieg Tlenowy)",
+         "cel": "Spokojny bieg tlenowy 8-10 km po Longu. Tętno 145-155 bpm (AeT 160-164 bpm), nogi 0/10.",
+         "rozgrzewka": "Bieżnia: 5-6 min marszu + 1 km lekkiego truchtu (lub spokojny start w terenie)",
+         "bieg": "8-10 km w strefie 145-155 bpm (las lub bieżnia, bez szarpania na zbiegach)",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Środa (Balans i Góra Ciała)",
+         "cel": "Balans jednonóż, przenoszenie ciężaru i góra ciała. Start od prawej strony, 0/10, bez gumy zaczepianej.",
+         "rozgrzewka": "5 min lekkiego ruchu i mobilności stawów",
+         "aktywnosc": "Trening uzupełniający w domu (Tydzień B - Balans i góra ciała)",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Równowaga jednonóż z lekkim sięgnięciem ręką (twarda podłoga, oczy otwarte) 3x30s na stronę (start od prawej nogi)",
+            "Suitcase carry (spacer farmera jednorącz z hantlem 7-8 kg) 3x30-40s na stronę (start od prawej ręki)",
+            "Wiosłowanie w opadzie tułowia 7-8 kg 3x8-10 na stronę (start od prawej ręki)",
+            "Wykrok w tył z lekkim podparciem lub bez obciążenia (oś kolana) 3x6 na stronę (start od prawej nogi)",
+            "Wyciskanie hantli nad głowę stojąc 6 kg 3x10 na stronę (start od prawej ręki)",
+            "Dead bug z pauzą 3s 2x8 na stronę (start od prawej strony)"
+         ]
+      },
+      {
+         "dzien": "Czwartek (Krótki Tlen lub Spacer)",
+         "cel": "Lekkie domknięcie roku bez zmęczenia. Jeśli jest czas i 0/10: krótki tlen; jeśli nie: sam spacer.",
+         "rozgrzewka": "5 min marszu / lekkiego truchtu (jeśli bieg)",
+         "bieg": "Wariant bieg: 6-8 km w strefie 145-155 bpm. Wariant spacer: 30-45 min marszu",
+         "chlodzenie": "3-5 min spokojnego marszu (jeśli bieg)",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, start od prawej nogi - tylko po biegu)"
+         ]
+      },
+      {
+         "dzien": "Piątek (Regeneracja)",
+         "cel": "Spokojny start roku, regeneracja po sylwestrze i odciążenie nóg.",
+         "rozgrzewka": "brak",
+         "aktywnosc": "OFF / krótki spacer w ciągu dnia",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": []
+      },
+      {
+         "dzien": "Sobota (Long Run)",
+         "cel": "Główny bieg tygodnia 14-16 km. Pilnujemy tlenu 145-155 bpm (po zeszłotygodniowym 158 bpm bez dokręcania).",
+         "rozgrzewka": "Bieżnia: 5-6 min marszu + 1 km lekkiego truchtu (lub spokojny start w lesie)",
+         "bieg": "14-16 km w strefie 145-155 bpm (las lub bieżnia)",
+         "chlodzenie": "3-5 min spokojnego marszu",
+         "cwiczenia": [
+            "Hip hike na stepie 2x10 na stronę (twarda podłoga, zaczynam od prawej nogi)"
+         ]
+      },
+      {
+         "dzien": "Niedziela (Wyciszenie)",
+         "cel": "Krótkie wyciszenie po Longu i ocena stanu nóg przed wejściem w styczeń (0/10).",
+         "rozgrzewka": "5 min lekkiego ruchu i oddechu",
+         "aktywnosc": "Krótka mobilność / OFF",
+         "chlodzenie": "spokojny oddech",
+         "cwiczenia": [
+            "Równowaga jednonóż 2x30s na stronę (twarda podłoga, start od prawej nogi)",
+            "Bird dog z kontrolą odcinka lędźwiowego 2x8 na stronę (start od prawej strony)",
+            "Rolowanie czworogłowego obunóż na rollerze 60s (bez pasma IT i bez tyłu prawego uda)"
+         ]
+      }
    ]
 ]
